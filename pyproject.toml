@@ -1,0 +1,21 @@
+[project]
+name = "shopvoice"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "audio-recorder-streamlit>=0.0.10",
+    "fastapi>=0.111.0",
+    "httpx>=0.27.0",
+    "langchain>=0.2.0",
+    "langchain-openai>=0.1.0",
+    "langgraph>=0.2.0",
+    "openai>=1.30.0",
+    "pydantic>=2.7.0",
+    "python-dotenv>=1.0.0",
+    "python-multipart>=0.0.9",
+    "sse-starlette>=2.1.0",
+    "streamlit>=1.35.0",
+    "uvicorn>=0.30.0",
+]
